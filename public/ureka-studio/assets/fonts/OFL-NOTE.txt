@@ -1,0 +1,3 @@
+All four families are from Google Fonts under the SIL Open Font License 1.1 (free for commercial use, embedding and self-hosting).
+Bricolage Grotesque, Inter, Instrument Serif, JetBrains Mono. Source: https://fonts.google.com
+On the website, load them from Google Fonts or self-host these files (convert to WOFF2 for production).

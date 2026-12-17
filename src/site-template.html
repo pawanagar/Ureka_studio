@@ -1,0 +1,628 @@
+<svg width="0" height="0" style="position:absolute">
+  <symbol id="i-wa" viewBox="0 0 24 24"><path d="M3.5 20.5l1.3-4.2A8.5 8.5 0 1 1 8 19.4z"/><path d="M9 8.5c0 3.5 3 6.5 6.5 6.5l1-1.6-2-1-1 .8c-1-.4-2-1.4-2.4-2.4l.8-1-1-2z" fill="currentColor" stroke="none"/></symbol>
+  <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
+  <symbol id="i-check" viewBox="0 0 24 24"><path d="M4 12.5l5 5L20 6.5"/></symbol>
+  <symbol id="i-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></symbol>
+  <symbol id="i-doc" viewBox="0 0 24 24"><path d="M6 3h8l4 4v14H6z"/><path d="M14 3v4h4M9 12h6M9 16h6"/></symbol>
+  <symbol id="i-share" viewBox="0 0 24 24"><circle cx="6" cy="12" r="2.5"/><circle cx="18" cy="6" r="2.5"/><circle cx="18" cy="18" r="2.5"/><path d="M8.2 10.8l7.6-3.6M8.2 13.2l7.6 3.6"/></symbol>
+  <symbol id="i-code" viewBox="0 0 24 24"><path d="M8 7l-5 5 5 5M16 7l5 5-5 5M14 4l-4 16"/></symbol>
+  <symbol id="i-spark" viewBox="0 0 24 24"><path d="M12 3l2 6 6 2-6 2-2 6-2-6-6-2 6-2z"/></symbol>
+  <symbol id="i-chart" viewBox="0 0 24 24"><path d="M4 20V4M4 20h16M8 16v-5M12 16V8M16 16v-3"/></symbol>
+  <symbol id="i-repeat" viewBox="0 0 24 24"><path d="M4 10a6 6 0 0 1 6-6h8M15 1l3 3-3 3M20 14a6 6 0 0 1-6 6H6M9 23l-3-3 3-3"/></symbol>
+  <symbol id="i-cal" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></symbol>
+  <symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/><path d="M8.5 12l2.5 2.5 4.5-5"/></symbol>
+  <symbol id="i-key" viewBox="0 0 24 24"><circle cx="8" cy="15" r="4"/><path d="M11 12l9-9M17 6l3 3"/></symbol>
+  <symbol id="i-film" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M7 4v16M17 4v16M3 9h4M3 15h4M17 9h4M17 15h4"/></symbol>
+  <symbol id="i-mic" viewBox="0 0 24 24"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5 11a7 7 0 0 0 14 0M12 18v3"/></symbol>
+  <symbol id="i-pen" viewBox="0 0 24 24"><path d="M4 20l4-1 11-11-3-3L5 16z"/></symbol>
+  <symbol id="i-scissors" viewBox="0 0 24 24"><circle cx="6" cy="6" r="3"/><circle cx="6" cy="18" r="3"/><path d="M8.5 7.5L20 18M8.5 16.5L20 6"/></symbol>
+  <symbol id="i-box" viewBox="0 0 24 24"><path d="M3 7l9-4 9 4v10l-9 4-9-4z"/><path d="M3 7l9 4 9-4M12 11v10"/></symbol>
+  <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h10"/></symbol>
+  <symbol id="i-x" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></symbol>
+  <symbol id="i-phone" viewBox="0 0 24 24"><path d="M5 3h4l2 5-2.5 1.5a11 11 0 0 0 6 6L16 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 5a2 2 0 0 1 2-2z"/></symbol>
+  <symbol id="i-mail" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></symbol>
+  <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></symbol>
+  <symbol id="i-pin" viewBox="0 0 24 24"><path d="M12 21s-7-6-7-12a7 7 0 0 1 14 0c0 6-7 12-7 12z"/><circle cx="12" cy="9" r="2.5"/></symbol>
+  <symbol id="i-layers" viewBox="0 0 24 24"><path d="M12 3l9 5-9 5-9-5z"/><path d="M3 13l9 5 9-5"/></symbol>
+  <symbol id="i-eye" viewBox="0 0 24 24"><path d="M2 12s4-7 10-7 10 7 10 7-4 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></symbol>
+</svg>
+
+<!-- ================= SHARED INCLUDES ================= -->
+<template id="inc-nav">
+  <header class="nav"><div class="wrap">
+    <a class="logo"><span class="mk"></span>ureka <span class="tag">studio</span></a>
+    <nav class="navlinks"><a data-k="marketing">Digital marketing</a><a data-k="video">AI video</a><a data-k="work">Work</a><a data-k="pricing">Pricing</a><a data-k="about">About</a><a data-k="contact">Contact</a></nav>
+    <div class="navr"><a class="btn btn-k btn-sm"><svg class="i"><use href="#i-wa"/></svg>WhatsApp us</a><span class="burger"><svg class="i"><use href="#i-menu"/></svg></span></div>
+  </div></header>
+</template>
+
+<template id="inc-cta">
+  <section class="sec"><div class="wrap">
+    <div class="ctaband">
+      <div>
+        <span class="eyebrow" style="color:var(--ink)">Start this week</span>
+        <h2 class="h2" style="margin-top:16px">Let’s plan your first month.</h2>
+        <p style="font-size:19px;margin-top:18px;max-width:520px">Share your website and goals on WhatsApp. You’ll get a written plan and a start date within 24 hours.</p>
+        <div class="btns" style="margin-top:30px"><a class="btn btn-k"><svg class="i"><use href="#i-wa"/></svg>Get a fixed quote on WhatsApp</a></div>
+      </div>
+      <div class="ctabox">
+        <div class="row"><span>WhatsApp / call</span><b>+91 96250 30157</b></div>
+        <div class="row"><span>Email</span><b>info@ureka.dev</b></div>
+        <div class="row"><span>Hours</span><b>6 am – 11:30 pm, every day</b></div>
+        <div class="row"><span>Reply</span><b>Within a few hours</b></div>
+      </div>
+    </div>
+  </div></section>
+</template>
+
+<template id="inc-footer">
+  <footer class="footer"><div class="wrap">
+    <div class="fgrid">
+      <div><a class="logo"><span class="mk"></span>ureka <span class="tag">studio</span></a>
+        <p>Digital marketing and AI video by Ureka Technologies LLP, New Delhi. The same team that builds websites, apps and AI tools at ureka.dev.</p></div>
+      <div><h4>Services</h4><ul><li>Digital marketing retainer</li><li>AI video production</li><li>Pricing</li><li>Work</li></ul></div>
+      <div><h4>Company</h4><ul><li>About</li><li>Contact</li><li>ureka.dev ↗</li><li>Ureka CMS ↗</li></ul></div>
+      <div><h4>Talk to us</h4><ul><li>+91 96250 30157</li><li>info@ureka.dev</li><li>6 am – 11:30 pm, every day</li><li>New Delhi · serving Delhi NCR</li></ul></div>
+    </div>
+    <div class="fbot"><span>© 2026 Ureka Technologies LLP · New Delhi</span><span>*Introductory prices. Not affiliated with Eureka Forbes or other “Ureka” companies.</span></div>
+  </div></footer>
+</template>
+
+<template id="inc-mmenu">
+  <div class="mmenu">
+    <div class="top"><a class="logo" style="color:#fff"><span class="mk" style="background:#fff"></span>ureka <span class="tag">studio</span></a><span class="x"><svg class="i"><use href="#i-x"/></svg></span></div>
+    <ul><li>Digital marketing <small>₹5,000/mo*</small></li><li>AI video <small>new</small></li><li>Work</li><li>Pricing</li><li>About</li><li>Contact</li></ul>
+    <div class="bt"><a class="btn" style="background:var(--wa);color:#05290f"><svg class="i"><use href="#i-wa"/></svg>Get a fixed quote on WhatsApp</a><a class="btn btn-o" style="border-color:#fff;color:#fff"><svg class="i"><use href="#i-phone"/></svg>Call +91 96250 30157</a></div>
+  </div>
+</template>
+
+<!-- ================= PAGE: HOME ================= -->
+<template id="p-home">
+  <div data-inc="nav"></div>
+  <section class="hero"><div class="wrap hero-g">
+    <div>
+      <span class="eyebrow">Digital marketing · AI video · New Delhi</span>
+      <h1 class="h1" style="margin-top:22px">Marketing that shows up <span class="it">every week.</span></h1>
+      <p class="lead">SEO, blogs, social media and AI-made marketing videos, run by Ureka: the team that builds websites, apps and AI tools for Indian businesses.</p>
+      <div class="btns"><a class="btn btn-p"><svg class="i"><use href="#i-wa"/></svg>Get a fixed quote on WhatsApp</a><a class="btn btn-o">See plans <svg class="i"><use href="#i-arrow"/></svg></a></div>
+      <div class="trust"><span><b>45+</b>projects delivered</span><span><b>25+</b>clients across India</span><span><b>₹5,000</b>/month*</span></div>
+    </div>
+    <div class="collage">
+      <div class="c-search"><div class="u">yourbusiness.in › blog</div><div class="t">Physiotherapy in Gurugram: what a first visit costs and what to expect</div><div class="bar" style="width:92%"></div><div class="bar" style="width:70%"></div></div>
+      <div class="c-phone"><div style="position:relative"><img src="img/v3.jpg"><span class="play"></span></div></div>
+      <div class="c-post"><div class="who"><i></i>Your brand · Instagram</div><div class="ph">5 signs you need a check-up</div></div>
+      <div class="c-stat"><div class="k">Organic visits</div><svg viewBox="0 0 200 70" class="i" style="stroke:var(--ink);stroke-width:3"><path d="M2 62 L40 52 L70 56 L100 38 L130 34 L160 18 L198 6"/></svg></div>
+    </div>
+  </div></section>
+
+  <section class="sec tight white"><div class="wrap">
+    <div class="sec-head"><div><span class="eyebrow">Two services, one team</span><h2 class="h2">Pick the work you want off your plate.</h2></div><p class="lead">Start with one. Add the other when it makes sense. Every price is written down before we start.</p></div>
+    <div class="g2">
+      <div class="svc a">
+        <div class="ico"><svg class="i"><use href="#i-search"/></svg></div>
+        <h3 class="h3" style="font-size:34px">Digital marketing retainer</h3>
+        <p class="muted" style="font-size:17px">SEO, blogs and social media handled every week, with a report you can read in two minutes.</p>
+        <ul class="ticks">
+          <li><svg class="i"><use href="#i-check"/></svg>SEO and Search Console, every week</li>
+          <li><svg class="i"><use href="#i-check"/></svg>2 blog articles a week on your site</li>
+          <li><svg class="i"><use href="#i-check"/></svg>2 posts a week on Facebook, Instagram, X, LinkedIn and YouTube Shorts</li>
+          <li><svg class="i"><use href="#i-check"/></svg>Ureka CMS for your blog, included at no extra cost</li>
+        </ul>
+        <div class="push" style="display:flex;justify-content:space-between;align-items:flex-end;gap:16px;flex-wrap:wrap"><div class="price">₹5,000<small> / month<span class="ast">*</span></small></div><a class="btn btn-o btn-sm">Explore marketing <svg class="i"><use href="#i-arrow"/></svg></a></div>
+      </div>
+      <div class="svc b">
+        <div class="ico v" style="background:var(--ink3)"><svg class="i"><use href="#i-film"/></svg></div>
+        <h3 class="h3" style="font-size:34px">AI video production <span class="chip lime" style="vertical-align:middle;margin-left:6px">New</span></h3>
+        <p class="muted" style="font-size:17px">Reels, explainers, ads and launch films. Script, visuals, voice-over and music, made with AI and finished by our team.</p>
+        <div class="svc-thumbs"><img src="img/v6.jpg"><img src="img/v4.jpg"><img src="img/v8.jpg"></div>
+        <ul class="ticks">
+          <li><svg class="i"><use href="#i-check"/></svg>Delivered in 9:16, 1:1 and 16:9</li>
+          <li><svg class="i"><use href="#i-check"/></svg>No film crew, no actors, no shoot day</li>
+        </ul>
+        <div class="push" style="display:flex;justify-content:space-between;align-items:flex-end;gap:16px;flex-wrap:wrap"><div class="price">₹2,999<small> / video<span class="ast">*</span></small></div><a class="btn btn-w btn-sm">Explore AI video <svg class="i"><use href="#i-arrow"/></svg></a></div>
+      </div>
+    </div>
+  </div></section>
+
+  <section class="sec"><div class="wrap">
+    <div class="sec-head"><div><span class="eyebrow">The problem</span><h2 class="h2">Most small businesses market in bursts, then go quiet.</h2></div></div>
+    <div class="g3">
+      <div class="num-card"><div class="n">01</div><h3>Posting stops when work gets busy</h3><p>Pages go weeks without an update, and followers stop expecting to hear from you.</p></div>
+      <div class="num-card"><div class="n">02</div><h3>The website isn’t built to be found</h3><p>Missing titles, slow pages and no Search Console setup mean Google can’t rank what it can’t read.</p></div>
+      <div class="num-card"><div class="n">03</div><h3>Nobody can say what’s working</h3><p>Without a monthly report, time and money go out and nothing measurable comes back.</p></div>
+    </div>
+  </div></section>
+
+  <section class="sec dark"><div class="wrap">
+    <div class="sec-head"><div><span class="eyebrow v">Video we’ve made</span><h2 class="h2">Short videos that make people stop scrolling.</h2></div><p class="lead">Made in-house for our own product, Ureka LMS. The same team makes yours.</p></div>
+    <div class="reel">
+      <div class="vid w" style="grid-row:span 2;aspect-ratio:auto"><img src="img/v5.jpg"><span class="ar">16:9</span><span class="play"></span><div class="meta"><span>Product launch film</span><span class="dur">0:46</span></div></div>
+      <div class="vid t"><img src="img/v3.jpg"><span class="ar">9:16</span><div class="meta"><span>Social ad</span><span class="dur">0:24</span></div></div>
+      <div class="vid t"><img src="img/v8.jpg"><span class="ar">9:16</span><div class="meta"><span>3-step Reel</span><span class="dur">0:24</span></div></div>
+    </div>
+    <div class="btns" style="margin-top:36px"><a class="btn btn-w">See all work <svg class="i"><use href="#i-arrow"/></svg></a></div>
+  </div></section>
+
+  <section class="sec"><div class="wrap">
+    <div class="g2" style="gap:80px;align-items:center">
+      <div><span class="eyebrow">Why a tech team</span><h2 class="h2" style="margin-top:16px">We build websites for a living. When your SEO needs a code change, we make it ourselves.</h2></div>
+      <div class="g2" style="gap:16px">
+        <div class="card"><div class="ico"><svg class="i"><use href="#i-code"/></svg></div><h3>Fixes in your code</h3><p>Page speed, schema and broken links fixed by developers, not just listed in a PDF.</p></div>
+        <div class="card"><div class="ico"><svg class="i"><use href="#i-key"/></svg></div><h3>Everything in your name</h3><p>Search Console, Analytics and every social page sit under your email.</p></div>
+        <div class="card"><div class="ico"><svg class="i"><use href="#i-wa"/></svg></div><h3>One WhatsApp chat</h3><p>Talk directly to the people doing the work. Replies within a few hours.</p></div>
+        <div class="card"><div class="ico"><svg class="i"><use href="#i-chart"/></svg></div><h3>One-page report</h3><p>Traffic, rankings, enquiries and reach every month, with a 30-minute call.</p></div>
+      </div>
+    </div>
+  </div></section>
+
+  <section class="sec alt"><div class="wrap">
+    <div class="sec-head"><div><span class="eyebrow">How it works</span><h2 class="h2">From first message to first post in a week.</h2></div></div>
+    <div class="steps">
+      <div class="step"><div class="n">1</div><h3>Message us</h3><p>Send your website and goals on WhatsApp.</p></div>
+      <div class="step"><div class="n">2</div><h3>Get a written plan</h3><p>Plan, price and start date within 24 hours.</p></div>
+      <div class="step"><div class="n">3</div><h3>Setup month</h3><p>Audit, tracking, brand kit, keyword map and clean profiles.</p></div>
+      <div class="step"><div class="n">4</div><h3>Weekly work</h3><p>Articles, posts and videos go out. Report and call every month.</p></div>
+    </div>
+  </div></section>
+
+  <section class="sec"><div class="wrap faq">
+    <div><span class="eyebrow">Questions</span><h2 class="h2" style="margin-top:16px">Asked before every start.</h2><p class="lead" style="margin-top:16px">Something else? Ask on WhatsApp.</p></div>
+    <div>
+      <div class="qa open"><h4>What does ₹5,000 a month include?</h4><p>SEO and Search Console, 2 blog articles a week, 2 posts a week on five platforms, technical SEO fixes, keyword tracking, Ureka CMS for your blog, and a monthly report and call. This is an introductory price.</p></div>
+      <div class="qa"><h4>Who owns the accounts and content?</h4></div>
+      <div class="qa"><h4>Do the videos use AI avatars or fake people?</h4></div>
+      <div class="qa"><h4>How are AI videos priced?</h4></div>
+      <div class="qa"><h4>How fast can we start?</h4></div>
+    </div>
+  </div></section>
+  <div data-inc="cta"></div>
+  <div data-inc="footer"></div>
+</template>
+
+<!-- ================= PAGE: DIGITAL MARKETING ================= -->
+<template id="p-marketing">
+  <div data-inc="nav"></div>
+  <section class="phero"><div class="wrap phero-g">
+    <div>
+      <span class="eyebrow">Digital marketing retainer</span>
+      <h1 class="h1">SEO, blogs and social media. <span class="it">One team.</span></h1>
+      <p class="lead">Search, content and social handled every week by the people who also build and fix websites. One plan, one price, one report.</p>
+      <div class="btns"><a class="btn btn-p"><svg class="i"><use href="#i-wa"/></svg>Get a fixed quote on WhatsApp</a><a class="btn btn-o">₹5,000 / month<span class="ast">*</span></a></div>
+    </div>
+    <div class="mock-rank">
+      <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:8px"><b style="font-family:var(--display);font-size:20px">Keyword tracking</b><span class="chip">Illustrative</span></div>
+      <div class="row"><span>physiotherapist near me</span><span class="pos">#4 ▲3</span></div>
+      <div class="row"><span>knee pain treatment gurugram</span><span class="pos">#7 ▲5</span></div>
+      <div class="row"><span>sports injury clinic</span><span class="pos dn">#12 ▼1</span></div>
+      <div class="row"><span>back pain exercises at home</span><span class="pos">#3 ▲2</span></div>
+      <div class="row"><span>physio home visit cost</span><span class="pos">#9 new</span></div>
+    </div>
+  </div></section>
+
+  <section class="sec tight dark"><div class="wrap">
+    <div class="stats">
+      <div class="stat"><div class="v">8–9</div><p>blog articles, written and published on your site</p></div>
+      <div class="stat"><div class="v">43</div><p>social posts across five platforms, designed and scheduled</p></div>
+      <div class="stat"><div class="v">25</div><p>target keywords tracked every week</p></div>
+      <div class="stat"><div class="v">1</div><p>one-page report and a 30-minute review call</p></div>
+    </div>
+    <p class="fine" style="margin-top:36px">Every month.</p>
+  </div></section>
+
+  <section class="sec"><div class="wrap">
+    <div class="sec-head"><div><span class="eyebrow">What’s included</span><h2 class="h2">Search, content and social, handled by one team.</h2></div><p class="lead">All of it, every month, in one plan.</p></div>
+    <div class="g3">
+      <div class="card"><div class="ico"><svg class="i"><use href="#i-search"/></svg></div><h3>SEO and Search Console</h3><p>Keyword plan, on-page fixes, indexing and sitemap checks, and Search Console monitoring every week.</p></div>
+      <div class="card"><div class="ico"><svg class="i"><use href="#i-doc"/></svg></div><h3>2 blog articles a week</h3><p>Researched against your keywords, written, formatted and published on your website.</p></div>
+      <div class="card"><div class="ico"><svg class="i"><use href="#i-share"/></svg></div><h3>2 posts a week, five platforms</h3><p>Designed, captioned and scheduled on Facebook, Instagram, X, LinkedIn and YouTube Shorts.</p></div>
+      <div class="card"><div class="ico"><svg class="i"><use href="#i-code"/></svg></div><h3>Technical SEO fixes</h3><p>Page speed, Core Web Vitals, schema markup and broken links, fixed in your site’s code.</p></div>
+      <div class="card"><div class="ico"><svg class="i"><use href="#i-spark"/></svg></div><h3>AI search visibility</h3><p>Articles structured so Google AI Overviews and ChatGPT can quote and cite your business.</p></div>
+      <div class="card"><div class="ico"><svg class="i"><use href="#i-chart"/></svg></div><h3>Keyword tracking</h3><p>Your target searches tracked weekly, so you see where you rank and what moved.</p></div>
+      <div class="card"><div class="ico"><svg class="i"><use href="#i-repeat"/></svg></div><h3>Blog-to-social repurposing</h3><p>Each article becomes a carousel and a short-video script, so nothing is written once and forgotten.</p></div>
+      <div class="card"><div class="ico"><svg class="i"><use href="#i-cal"/></svg></div><h3>Monthly report and call</h3><p>Traffic, rankings, enquiries and post reach on one page, with a 30-minute review.</p></div>
+      <div class="card" style="background:var(--violet);border-color:var(--violet);color:#fff"><div class="ico" style="background:rgba(255,255,255,.16);color:#fff"><svg class="i"><use href="#i-layers"/></svg></div><h3>Ureka CMS, included</h3><p style="color:#E3DCFF">Our own content system runs your blog. Included in the plan at no extra cost.</p></div>
+    </div>
+  </div></section>
+
+  <section class="sec alt"><div class="wrap">
+    <div class="sec-head"><div><span class="eyebrow">A typical week</span><h2 class="h2">What goes out, and when.</h2></div></div>
+    <div class="week">
+      <div class="day"><div class="d">Mon</div><div class="tasks"><div class="task"><i style="background:var(--orange)"></i>Blog article</div><div class="task"><i style="background:var(--violet)"></i>Instagram post</div><div class="task"><i style="background:#0a66c2"></i>LinkedIn post</div></div></div>
+      <div class="day"><div class="d">Tue</div><div class="tasks"><div class="task"><i style="background:#1877f2"></i>Facebook post</div><div class="task"><i style="background:var(--ink)"></i>X post</div><div class="task"><i style="background:#ff0000"></i>YouTube Short</div></div></div>
+      <div class="day"><div class="d">Wed</div><div class="tasks"><div class="task"><i style="background:var(--violet)"></i>Instagram post</div><div class="task"><i style="background:#0a66c2"></i>LinkedIn post</div><div class="task"><i style="background:var(--lime)"></i>Ranking check</div></div></div>
+      <div class="day"><div class="d">Thu</div><div class="tasks"><div class="task"><i style="background:var(--orange)"></i>Blog article</div><div class="task"><i style="background:#1877f2"></i>Facebook post</div><div class="task"><i style="background:var(--ink)"></i>X post</div></div></div>
+      <div class="day"><div class="d">Fri</div><div class="tasks"><div class="task"><i style="background:#ff0000"></i>YouTube Short</div><div class="task"><i style="background:var(--lime)"></i>Search Console check</div></div></div>
+    </div>
+    <div class="monthly"><b style="font-family:var(--mono);font-size:13px;text-transform:uppercase;letter-spacing:.08em;margin-right:8px">Every month →</b><span class="chip">Content calendar approval</span><span class="chip">Technical fixes shipped</span><span class="chip">Performance report</span><span class="chip">30-minute review call</span></div>
+  </div></section>
+
+  <section class="sec"><div class="wrap">
+    <div class="sec-head"><div><span class="eyebrow">Your first month</span><h2 class="h2">Before the first post goes out, we set up what the work depends on.</h2></div></div>
+    <div class="steps s5">
+      <div class="step"><div class="n">1</div><h3>Website audit</h3><p>Speed, indexing, titles and content gaps, written up as a fix list.</p></div>
+      <div class="step"><div class="n">2</div><h3>Tracking connected</h3><p>Search Console and Analytics set up or verified.</p></div>
+      <div class="step"><div class="n">3</div><h3>Brand kit</h3><p>Colours, fonts, tone of voice and post templates agreed once.</p></div>
+      <div class="step"><div class="n">4</div><h3>Keyword map</h3><p>The searches you want to win, mapped to pages and articles.</p></div>
+      <div class="step"><div class="n">5</div><h3>Profiles cleaned up</h3><p>Bios, links, cover images and contact details made consistent.</p></div>
+    </div>
+  </div></section>
+
+  <section class="sec white"><div class="wrap">
+    <div class="sec-head"><div><span class="eyebrow">The monthly report</span><h2 class="h2">One page. Read it in two minutes.</h2></div><p class="lead">Layout shown with illustrative numbers.</p></div>
+    <div class="report">
+      <div class="hd"><b style="font-family:var(--display);font-size:22px">October report · yourbusiness.in</b><span class="chip">Illustrative</span></div>
+      <div class="kpi"><div class="k">Organic visits</div><div class="v">2,140</div><div class="d">▲ 18% vs last month</div></div>
+      <div class="kpi"><div class="k">Keywords in top 10</div><div class="v">9 / 25</div><div class="d">▲ 3 new</div></div>
+      <div class="kpi"><div class="k">Enquiries</div><div class="v">31</div><div class="d">▲ 7</div></div>
+      <div class="kpi"><div class="k">Post reach</div><div class="v">14.2k</div><div class="d">▲ 22%</div></div>
+      <div class="chart"><i style="height:30%"></i><i style="height:34%"></i><i style="height:32%"></i><i style="height:41%"></i><i style="height:45%"></i><i style="height:44%"></i><i style="height:52%"></i><i style="height:58%"></i><i style="height:57%"></i><i style="height:66%"></i><i style="height:74%"></i><i class="on" style="height:86%"></i></div>
+    </div>
+  </div></section>
+
+  <section class="sec dark"><div class="wrap own">
+    <div><span class="eyebrow">Ownership</span><h2 class="h2" style="margin-top:16px">Every account stays in your name.</h2></div>
+    <div>
+      <div class="ownrow"><div class="ico"><svg class="i"><use href="#i-key"/></svg></div><div><h3 class="h3">Logins</h3><p class="muted">Search Console, Analytics and every social page are set up under your email.</p></div></div>
+      <div class="ownrow"><div class="ico"><svg class="i"><use href="#i-doc"/></svg></div><div><h3 class="h3">Content</h3><p class="muted">Articles live on your domain. Designs and source files are shared every month.</p></div></div>
+      <div class="ownrow"><div class="ico"><svg class="i"><use href="#i-shield"/></svg></div><div><h3 class="h3">If you leave</h3><p class="muted">You keep everything: accounts, followers, articles and history.</p></div></div>
+    </div>
+  </div></section>
+
+  <section class="sec"><div class="wrap g2" style="gap:56px;align-items:center">
+    <div><span class="eyebrow">Price</span><h2 class="h2" style="margin-top:16px">One plan. Everything included.</h2><p class="lead" style="margin-top:16px">SEO, content and social media, run by a team that also builds and fixes websites.</p></div>
+    <div class="plan hl">
+      <span class="intro">Introductory price</span>
+      <div class="amt">₹5,000<span class="ast">*</span> <small>/ month</small></div>
+      <ul class="ticks">
+        <li><svg class="i"><use href="#i-check"/></svg>SEO and Search Console management</li>
+        <li><svg class="i"><use href="#i-check"/></svg>2 blog articles a week</li>
+        <li><svg class="i"><use href="#i-check"/></svg>2 posts a week on five platforms</li>
+        <li><svg class="i"><use href="#i-check"/></svg>Technical SEO fixes in your site’s code</li>
+        <li><svg class="i"><use href="#i-check"/></svg>AI search visibility</li>
+        <li><svg class="i"><use href="#i-check"/></svg>Keyword tracking, monthly report and call</li>
+      </ul>
+      <div class="cms"><svg class="i"><use href="#i-layers"/></svg><div><b>Ureka CMS included, no extra cost</b>The system that runs your blog, set up and hosted as part of the plan.</div></div>
+      <a class="btn btn-p"><svg class="i"><use href="#i-wa"/></svg>Get a fixed quote on WhatsApp</a>
+      <p class="fine">*Introductory price for early clients.</p>
+    </div>
+  </div></section>
+
+  <section class="sec alt"><div class="wrap faq">
+    <div><span class="eyebrow">Questions</span><h2 class="h2" style="margin-top:16px">About the retainer.</h2></div>
+    <div>
+      <div class="qa open"><h4>What is Ureka CMS and why is it free?</h4><p>Ureka CMS is our own content management system. It runs your blog so we can publish twice a week without slowing your site down. It’s included in the retainer at no extra cost.</p></div>
+      <div class="qa"><h4>Do I need a new website?</h4></div>
+      <div class="qa"><h4>Who writes the articles, and can I approve them?</h4></div>
+      <div class="qa"><h4>Is there a long contract?</h4></div>
+      <div class="qa"><h4>Will the price change after the introductory period?</h4></div>
+    </div>
+  </div></section>
+  <div data-inc="cta"></div>
+  <div data-inc="footer"></div>
+</template>
+
+<!-- ================= PAGE: AI VIDEO ================= -->
+<template id="p-video">
+  <div data-inc="nav"></div>
+  <section class="vhero"><div class="wrap phero-g" style="position:relative;z-index:1">
+    <div>
+      <span class="eyebrow v">AI video production</span>
+      <h1 class="h1">Professional marketing videos, <span class="it" style="color:#A693FF">without a film crew.</span></h1>
+      <p class="lead">Reels, explainers, ads and launch films. We write the script, generate the visuals, add voice-over and music, then check every shot before it reaches you.</p>
+      <div class="btns"><a class="btn btn-p"><svg class="i"><use href="#i-wa"/></svg>Get a fixed quote on WhatsApp</a><a class="btn btn-o">Watch samples <svg class="i"><use href="#i-arrow"/></svg></a></div>
+    </div>
+    <div class="vstage">
+      <div class="main"><div style="position:relative"><img src="img/v4.jpg"><span class="play"></span></div><div class="tl"><i style="flex:2;background:#7254FF"></i><i style="flex:1.2"></i><i style="flex:1.6"></i><i style="flex:1"></i><i style="flex:1.4"></i></div></div>
+      <div class="tall"><img src="img/v6.jpg"></div>
+      <div class="sq"><img src="img/v2.jpg" style="object-position:30% center"></div>
+      <div class="vchip" style="left:-10px;bottom:70px"><svg class="i" style="color:var(--violet)"><use href="#i-mic"/></svg>Voice-over added</div>
+      <div class="vchip d-only" style="left:330px;top:-6px"><span style="width:8px;height:8px;border-radius:50%;background:var(--wa)"></span>9:16 · 1:1 · 16:9</div>
+    </div>
+  </div></section>
+
+  <section class="sec"><div class="wrap">
+    <div class="sec-head"><div><span class="eyebrow v">What we make</span><h2 class="h2">Six formats that cover most marketing.</h2></div><p class="lead">Narrated, on brand and sized for every platform you post on.</p></div>
+    <div class="g3">
+      <div class="fmt"><div class="ar-box"><i style="width:40px;height:72px"></i></div><h3>Reels and Shorts</h3><p>Hook in the first two seconds, captions on, built for Instagram and YouTube Shorts.</p><div class="spec"><span>15–30 s</span><span>9:16</span></div></div>
+      <div class="fmt"><div class="ar-box"><i style="width:112px;height:63px"></i><i style="width:36px;height:64px"></i></div><h3>Product explainers</h3><p>What it is, who it’s for and how it works, in plain words with motion graphics.</p><div class="spec"><span>60–90 s</span><span>16:9</span><span>9:16</span></div></div>
+      <div class="fmt"><div class="ar-box"><i style="width:128px;height:72px"></i></div><h3>Launch films</h3><p>For a new product, branch or service. Made for your website, YouTube and WhatsApp.</p><div class="spec"><span>45–90 s</span><span>16:9</span></div></div>
+      <div class="fmt"><div class="ar-box"><i style="width:60px;height:60px"></i><i style="width:52px;height:65px"></i><i style="width:38px;height:68px"></i></div><h3>Social ads</h3><p>Several hooks from one script, so you can test which one brings enquiries.</p><div class="spec"><span>6–30 s</span><span>1:1</span><span>4:5</span><span>9:16</span></div></div>
+      <div class="fmt"><div class="ar-box"><i style="width:96px;height:54px"></i><i style="width:56px;height:56px"></i></div><h3>Feature announcements</h3><p>Show a new feature, menu, course or offer in under a minute.</p><div class="spec"><span>20–40 s</span><span>16:9</span><span>1:1</span></div></div>
+      <div class="fmt"><div class="ar-box"><i style="width:40px;height:72px"></i><i style="width:60px;height:60px"></i></div><h3>Festive and offer promos</h3><p>Diwali, Holi, new session, sale week. Ready before the date, not after.</p><div class="spec"><span>15–30 s</span><span>9:16</span><span>1:1</span></div></div>
+    </div>
+  </div></section>
+
+  <section class="sec dark"><div class="wrap">
+    <div class="sec-head"><div><span class="eyebrow v">Samples</span><h2 class="h2">Made in-house for Ureka LMS.</h2></div><p class="lead">Our own product videos. Client samples are added as they’re approved for sharing.</p></div>
+    <div class="g3 samples">
+      <div style="display:grid;gap:20px">
+        <div class="vid w"><img src="img/v1.jpg"><span class="ar">16:9</span><span class="play"></span><div class="meta"><span>Problem-first ad</span><span class="dur">0:24</span></div></div>
+        <div class="vid w"><img src="img/v9.jpg"><span class="ar">16:9</span><div class="meta"><span style="color:var(--ink);text-shadow:none">Editorial explainer</span><span class="dur">6:45</span></div></div>
+      </div>
+      <div class="vid t"><img src="img/v7.jpg"><span class="ar">9:16</span><span class="play"></span><div class="meta"><span>Launch film, vertical</span><span class="dur">0:46</span></div></div>
+      <div style="display:grid;gap:20px">
+        <div class="vid w"><img src="img/v10.jpg"><span class="ar">16:9</span><div class="meta"><span>App walkthrough</span><span class="dur">4:10</span></div></div>
+        <div class="vid w"><img src="img/v12.jpg"><span class="ar">16:9</span><div class="meta"><span>Launch film, quiz scene</span><span class="dur">0:46</span></div></div>
+      </div>
+    </div>
+  </div></section>
+
+  <section class="sec"><div class="wrap">
+    <div class="sec-head"><div><span class="eyebrow v">How a video is made</span><h2 class="h2">You approve the script before a single frame is made.</h2></div></div>
+    <div class="steps s6">
+      <div class="step"><div class="n" style="color:var(--violet)">1</div><h3>Brief on WhatsApp</h3><p>Send your product, offer or link. Photos and old videos help us match your style.</p></div>
+      <div class="step"><div class="n" style="color:var(--violet)">2</div><h3>Script and storyboard</h3><p>A shot-by-shot plan with the words of the voice-over. You approve or change it.</p></div>
+      <div class="step"><div class="n" style="color:var(--violet)">3</div><h3>Visuals generated</h3><p>AI-generated scenes and designed motion graphics, using your logo, colours and fonts.</p></div>
+      <div class="step"><div class="n" style="color:var(--violet)">4</div><h3>Voice and music</h3><p>Natural voice-over and licensed music, mixed to the cut.</p></div>
+      <div class="step"><div class="n" style="color:var(--violet)">5</div><h3>Review</h3><p>Ask for changes shot by shot. We fix the part that’s wrong, not the whole video.</p></div>
+      <div class="step"><div class="n" style="color:var(--violet)">6</div><h3>Delivery</h3><p>Final files in every size you need, ready to post.</p></div>
+    </div>
+  </div></section>
+
+  <section class="sec alt"><div class="wrap">
+    <div class="sec-head"><div><span class="eyebrow v">Compared</span><h2 class="h2">Where we fit.</h2></div><p class="lead">Between a full agency shoot and doing it yourself on an AI app.</p></div>
+    <table class="cmp d-only">
+      <tr><th></th><th>Agency shoot</th><th>DIY AI app</th><th class="us">Ureka Studio</th></tr>
+      <tr><td>Who writes the script</td><td>Agency</td><td>You</td><td class="us">We do. You approve it.</td></tr>
+      <tr><td>On brand</td><td>Yes</td><td>Often generic, wrong logo or text</td><td class="us">Your logo, colours and fonts in every shot</td></tr>
+      <tr><td>Shoot day, crew, actors</td><td>Needed</td><td>Not needed</td><td class="us">Not needed</td></tr>
+      <tr><td>Fixing one bad shot</td><td>Re-edit, extra cost</td><td>Regenerate everything</td><td class="us">We fix that shot only</td></tr>
+      <tr><td>Price</td><td>Quoted per project</td><td>Your time plus credits</td><td class="us">Fixed price, written down first</td></tr>
+    </table>
+    <div class="cmpm m-only">
+      <div class="card" style="background:var(--violet);color:#fff;border-color:var(--violet)"><b style="font-family:var(--display);font-size:22px">Ureka Studio</b>
+        <div style="border-color:rgba(255,255,255,.2)"><span style="color:#DCD4FF">Script</span><span>We write, you approve</span></div>
+        <div style="border-color:rgba(255,255,255,.2)"><span style="color:#DCD4FF">On brand</span><span>Every shot</span></div>
+        <div style="border-color:rgba(255,255,255,.2)"><span style="color:#DCD4FF">Shoot day</span><span>Not needed</span></div>
+        <div style="border-color:rgba(255,255,255,.2)"><span style="color:#DCD4FF">Bad shot</span><span>Fix that shot only</span></div>
+        <div style="border-color:rgba(255,255,255,.2)"><span style="color:#DCD4FF">Price</span><span>Fixed, in writing</span></div></div>
+      <div class="card"><b style="font-family:var(--display);font-size:20px">Agency shoot</b><div><span>Shoot day</span><span>Crew and actors needed</span></div><div><span>Bad shot</span><span>Re-edit, extra cost</span></div></div>
+      <div class="card"><b style="font-family:var(--display);font-size:20px">DIY AI app</b><div><span>Script</span><span>You write it</span></div><div><span>Bad shot</span><span>Regenerate everything</span></div></div>
+    </div>
+  </div></section>
+
+  <section class="sec"><div class="wrap g2" style="gap:72px;align-items:start">
+    <div><span class="eyebrow v">What you get</span><h2 class="h2" style="margin-top:16px">Files ready to post, not a link to a draft.</h2></div>
+    <div class="deliv">
+      <span class="chip"><svg class="i"><use href="#i-film"/></svg>MP4 in 9:16</span><span class="chip"><svg class="i"><use href="#i-film"/></svg>MP4 in 1:1</span><span class="chip"><svg class="i"><use href="#i-film"/></svg>MP4 in 16:9</span><span class="chip"><svg class="i"><use href="#i-pen"/></svg>Burned-in captions</span><span class="chip"><svg class="i"><use href="#i-doc"/></svg>Caption file (SRT)</span><span class="chip"><svg class="i"><use href="#i-eye"/></svg>Cover image / thumbnail</span><span class="chip"><svg class="i"><use href="#i-doc"/></svg>Final script</span><span class="chip"><svg class="i"><use href="#i-mic"/></svg>English or Hindi voice-over</span><span class="chip"><svg class="i"><use href="#i-scissors"/></svg>2 rounds of changes</span>
+    </div>
+  </div></section>
+
+  <section class="sec dark"><div class="wrap">
+    <div class="sec-head"><div><span class="eyebrow v">What we don’t do</span><h2 class="h2">Honest AI video.</h2></div><p class="lead">Rules we keep so your brand never looks fake.</p></div>
+    <div class="nolist">
+      <div class="no"><div class="x"><svg class="i"><use href="#i-x"/></svg></div><h3>No talking avatars</h3><p>No AI presenters pretending to be a person, and no lip-synced faces.</p></div>
+      <div class="no"><div class="x"><svg class="i"><use href="#i-x"/></svg></div><h3>No fake testimonials</h3><p>We never invent customers, reviews or results for your videos.</p></div>
+      <div class="no"><div class="x"><svg class="i"><use href="#i-x"/></svg></div><h3>No made-up product shots</h3><p>Your product appears as it is, from your photos and screens.</p></div>
+    </div>
+  </div></section>
+
+  <section class="sec"><div class="wrap">
+    <div class="sec-head"><div><span class="eyebrow v">Packages</span><h2 class="h2">Priced per video or per month.</h2></div><p class="lead">Need something else? Get a fixed quote on WhatsApp.</p></div>
+    <div class="plans p3">
+      <div class="plan"><span class="intro">Introductory</span><h3 class="h3">Single Reel</h3><div class="amt">₹2,999<span class="ast">*</span> <small>/ video</small></div><ul class="ticks"><li><svg class="i"><use href="#i-check"/></svg>15–30 s, 9:16 and 1:1</li><li><svg class="i"><use href="#i-check"/></svg>Script, voice-over, music</li><li><svg class="i"><use href="#i-check"/></svg>2 rounds of changes</li></ul><a class="btn btn-o">Order a Reel</a></div>
+      <div class="plan hl"><span class="badge chip lime">Most picked</span><span class="intro">Introductory</span><h3 class="h3">Monthly video pack</h3><div class="amt">₹14,999<span class="ast">*</span> <small>/ month</small></div><ul class="ticks"><li><svg class="i"><use href="#i-check"/></svg>8 Reels or Shorts a month</li><li><svg class="i"><use href="#i-check"/></svg>Content calendar planned with you</li><li><svg class="i"><use href="#i-check"/></svg>All sizes, captions, covers</li></ul><a class="btn btn-p"><svg class="i"><use href="#i-wa"/></svg>Start the pack</a></div>
+      <div class="plan"><span class="intro">Introductory</span><h3 class="h3">Explainer or launch film</h3><div class="amt">₹7,999<span class="ast">*</span> <small>/ video</small></div><ul class="ticks"><li><svg class="i"><use href="#i-check"/></svg>45–90 s, 16:9 plus a vertical cut</li><li><svg class="i"><use href="#i-check"/></svg>Storyboard approval</li><li><svg class="i"><use href="#i-check"/></svg>2 rounds of changes</li></ul><a class="btn btn-o">Order a film</a></div>
+    </div>
+    <p class="fine">*Introductory prices.</p>
+  </div></section>
+
+  <section class="sec alt"><div class="wrap faq">
+    <div><span class="eyebrow v">Questions</span><h2 class="h2" style="margin-top:16px">About AI video.</h2></div>
+    <div>
+      <div class="qa open"><h4>Will it look like AI?</h4><p>We mix AI-generated scenes with designed motion graphics and your real product photos and screens, then check every shot. Anything that looks off is fixed before you see it.</p></div>
+      <div class="qa"><h4>Can you use my logo, colours and fonts?</h4></div>
+      <div class="qa"><h4>Which languages can the voice-over be in?</h4></div>
+      <div class="qa"><h4>How long does one video take?</h4></div>
+      <div class="qa"><h4>Can I use the videos in paid ads?</h4></div>
+    </div>
+  </div></section>
+  <div data-inc="cta"></div>
+  <div data-inc="footer"></div>
+</template>
+
+<!-- ================= PAGE: WORK ================= -->
+<template id="p-work">
+  <div data-inc="nav"></div>
+  <section class="phero" style="padding-bottom:56px"><div class="wrap">
+    <span class="eyebrow">Work</span>
+    <h1 class="h1" style="margin-top:22px;max-width:1000px">Videos, posts and articles <span class="it">we’ve made.</span></h1>
+    <p class="lead" style="margin-top:24px">Most samples here are from our own product, Ureka LMS. Client work is added, without names, once clients approve it for sharing.</p>
+    <div class="filters"><span class="chip on">All</span><span class="chip">Video</span><span class="chip">Social posts</span><span class="chip">Blog and SEO</span></div>
+  </div></section>
+
+  <section style="padding-bottom:88px"><div class="wrap">
+    <div class="feat">
+      <div class="vid"><img src="img/v5.jpg"><span class="ar">16:9</span><span class="play" style="width:76px;height:76px"></span><div class="meta"><span></span><span class="dur">0:46</span></div></div>
+      <div class="txt"><span class="chip lime">Featured</span><h2 class="h2" style="font-size:40px;margin:18px 0 14px">Ureka LMS launch film</h2><p style="color:var(--muted-d)">A launch film for our white-label learning app: logo, quizzes, certificates and payments, shown in under a minute. Cut in 16:9 for YouTube and 9:16 for Reels.</p><div class="tags" style="display:flex;gap:8px;margin-top:20px"><span class="chip">Launch film</span><span class="chip">Motion graphics</span><span class="chip">Voice-over</span></div></div>
+    </div>
+  </div></section>
+
+  <section class="sec white" style="padding-top:88px"><div class="wrap">
+    <div class="sec-head"><div><span class="eyebrow">Video</span><h2 class="h2">More video.</h2></div></div>
+    <div class="wgrid">
+      <div class="witem"><div class="vid w"><img src="img/v1.jpg"><span class="ar">16:9</span><div class="meta"><span></span><span class="dur">0:24</span></div></div><h3>“Stop juggling” ad</h3><p>Problem-first ad for coaching institute owners.</p><div class="tags"><span class="chip">Social ad</span></div></div>
+      <div class="witem"><div class="vid w"><img src="img/v4.jpg"><span class="ar">16:9</span><div class="meta"><span></span><span class="dur">0:24</span></div></div><h3>“Your brand” spot</h3><p>White-label feature told in three lines.</p><div class="tags"><span class="chip">Feature</span></div></div>
+      <div class="witem"><div class="vid w"><img src="img/v9.jpg"><span class="ar">16:9</span><div class="meta"><span></span><span class="dur">6:45</span></div></div><h3>Owner’s guide</h3><p>Long-form explainer for institute owners.</p><div class="tags"><span class="chip">Explainer</span></div></div>
+      <div class="witem"><div class="vid w"><img src="img/v10.jpg"><span class="ar">16:9</span><div class="meta"><span></span><span class="dur">4:10</span></div></div><h3>Student app walkthrough</h3><p>Phone-screen demo with on-screen labels.</p><div class="tags"><span class="chip">Product demo</span></div></div>
+      <div class="witem"><div class="vid w"><img src="img/v2.jpg"><span class="ar">16:9</span><div class="meta"><span></span><span class="dur">0:24</span></div></div><h3>“Everything, one login”</h3><p>Four features, four cards, one message.</p><div class="tags"><span class="chip">Social ad</span></div></div>
+      <div class="witem"><div class="vid w"><img src="img/v11.jpg"><span class="ar">16:9</span><div class="meta"><span></span><span class="dur">6:45</span></div></div><h3>Certificates explainer</h3><p>One feature, explained slowly and clearly.</p><div class="tags"><span class="chip">Explainer</span></div></div>
+    </div>
+  </div></section>
+
+  <section class="sec"><div class="wrap">
+    <div class="sec-head"><div><span class="eyebrow">Social posts</span><h2 class="h2">Post formats we design every week.</h2></div><p class="lead">Sample designs. Each client gets templates in their own colours and fonts.</p></div>
+    <div class="posts">
+      <div class="post" style="background:var(--orange);color:var(--ink)"><span class="k">Carousel · 1/6</span><span class="t">What a website really costs in 2026</span><span class="f"><span>yourbrand</span><span>Swipe →</span></span></div>
+      <div class="post" style="background:var(--ink);color:#fff"><span class="k">Tip post</span><span class="t">3 things to fix on your Google profile today</span><span class="f"><span>yourbrand</span><span>Save</span></span></div>
+      <div class="post" style="background:var(--violet);color:#fff"><span class="k">Offer</span><span class="t">New batch starts 5 Jan. 20 seats.</span><span class="f"><span>yourbrand</span><span>Link in bio</span></span></div>
+      <div class="post" style="background:var(--lime);color:var(--ink)"><span class="k">From the blog</span><span class="t">Teeth whitening: cost and what to expect</span><span class="f"><span>yourbrand</span><span>Read →</span></span></div>
+    </div>
+  </div></section>
+
+  <section class="sec alt"><div class="wrap">
+    <div class="sec-head"><div><span class="eyebrow">Client results</span><h2 class="h2">Case studies, without names.</h2></div><p class="lead">We describe clients by industry and city. Results are published only with real numbers from their reports.</p></div>
+    <div class="g3">
+      <div class="tpl"><span class="chip">Template</span><h3 class="h3" style="margin:18px 0 8px">[Industry], [City]</h3><p class="muted">[What they needed] → [What we did] → [Result from their monthly report]</p><div style="display:flex;gap:24px;margin-top:22px"><div><b style="font:700 32px var(--display)">[x]%</b><p class="small muted">organic visits</p></div><div><b style="font:700 32px var(--display)">[x]</b><p class="small muted">enquiries / mo</p></div></div></div>
+      <div class="tpl"><span class="chip">Template</span><h3 class="h3" style="margin:18px 0 8px">[Industry], [City]</h3><p class="muted">[Video pack brief] → [Formats delivered] → [Reach or enquiries]</p></div>
+      <div class="tpl" style="display:flex;flex-direction:column;justify-content:center;align-items:flex-start;gap:16px"><h3 class="h3">Be the next case study.</h3><a class="btn btn-k btn-sm"><svg class="i"><use href="#i-wa"/></svg>Talk to us</a></div>
+    </div>
+  </div></section>
+  <div data-inc="cta"></div>
+  <div data-inc="footer"></div>
+</template>
+
+<!-- ================= PAGE: PRICING ================= -->
+<template id="p-pricing">
+  <div data-inc="nav"></div>
+  <section class="phero center" style="padding-bottom:64px"><div class="wrap">
+    <span class="eyebrow">Pricing</span>
+    <h1 class="h1" style="margin:22px auto 0;max-width:980px">Prices written down <span class="it">before work starts.</span></h1>
+    <p class="lead">Introductory prices for our first clients. No hidden setup fee. If the scope changes, the new price is written down first.</p>
+  </div></section>
+
+  <section style="padding-bottom:110px"><div class="wrap">
+    <div class="plans p3">
+      <div class="plan hl"><span class="badge chip lime">Most picked</span><span class="intro">Introductory price</span><h3 class="h3">Digital marketing retainer</h3><div class="amt">₹5,000<span class="ast">*</span> <small>/ month</small></div>
+        <ul class="ticks"><li><svg class="i"><use href="#i-check"/></svg>SEO and Search Console, weekly</li><li><svg class="i"><use href="#i-check"/></svg>2 blog articles a week</li><li><svg class="i"><use href="#i-check"/></svg>2 posts a week, five platforms</li><li><svg class="i"><use href="#i-check"/></svg>Technical SEO fixes in code</li><li><svg class="i"><use href="#i-check"/></svg>AI search visibility</li><li><svg class="i"><use href="#i-check"/></svg>Monthly report and call</li></ul>
+        <div class="cms"><svg class="i"><use href="#i-layers"/></svg><div><b>Ureka CMS included</b>No extra cost.</div></div>
+        <a class="btn btn-p"><svg class="i"><use href="#i-wa"/></svg>Start the retainer</a></div>
+      <div class="plan"><span class="intro">Introductory price</span><h3 class="h3">Monthly video pack</h3><div class="amt">₹14,999<span class="ast">*</span> <small>/ month</small></div>
+        <ul class="ticks"><li><svg class="i"><use href="#i-check"/></svg>8 Reels or Shorts a month</li><li><svg class="i"><use href="#i-check"/></svg>Scripts and calendar planned with you</li><li><svg class="i"><use href="#i-check"/></svg>Voice-over and music</li><li><svg class="i"><use href="#i-check"/></svg>9:16, 1:1 and 16:9 files</li><li><svg class="i"><use href="#i-check"/></svg>Captions and covers</li></ul>
+        <a class="btn btn-k"><svg class="i"><use href="#i-wa"/></svg>Start the pack</a></div>
+      <div class="plan"><span class="intro">Introductory price</span><h3 class="h3">Single videos</h3><div class="amt">₹2,999<span class="ast">*</span> <small>/ Reel</small></div>
+        <ul class="ticks"><li><svg class="i"><use href="#i-check"/></svg>Reel or Short, 15–30 s</li><li><svg class="i"><use href="#i-check"/></svg>Explainer or launch film, 45–90 s: <b>₹7,999*</b></li><li><svg class="i"><use href="#i-check"/></svg>Script approval before production</li><li><svg class="i"><use href="#i-check"/></svg>2 rounds of changes</li></ul>
+        <a class="btn btn-o">Order a video</a></div>
+    </div>
+    <div style="margin-top:24px;background:var(--orange);border-radius:28px;padding:36px 40px;display:flex;justify-content:space-between;align-items:center;gap:32px;flex-wrap:wrap">
+      <div><span class="intro" style="background:var(--ink);color:var(--lime)">Bundle · Introductory</span><h3 class="h3" style="font-size:32px;margin-top:14px">Retainer + 4 Reels a month</h3><p style="margin-top:6px">Everything in the marketing retainer, plus four videos made from your best articles.</p></div>
+      <div style="display:flex;align-items:center;gap:28px;flex-wrap:wrap"><div class="amt" style="font:700 52px var(--display);letter-spacing:-.04em">₹11,999<span style="font-size:20px;vertical-align:top">*</span><small style="font:500 17px var(--body)"> / month</small></div><a class="btn btn-k"><svg class="i"><use href="#i-wa"/></svg>Ask about the bundle</a></div>
+    </div>
+    <p class="fine">*Introductory prices for early clients.</p>
+  </div></section>
+
+  <section class="sec white"><div class="wrap">
+    <div class="sec-head"><div><span class="eyebrow">Compare</span><h2 class="h2">What’s in each plan.</h2></div></div>
+    <table class="cmp d-only">
+      <tr><th>Included</th><th class="us">Marketing retainer</th><th>Video pack</th><th>Bundle</th></tr>
+      <tr><td>SEO and Search Console</td><td class="us">✓ Weekly</td><td>—</td><td>✓ Weekly</td></tr>
+      <tr><td>Blog articles</td><td class="us">2 a week</td><td>—</td><td>2 a week</td></tr>
+      <tr><td>Social posts</td><td class="us">2 a week × 5 platforms</td><td>—</td><td>2 a week × 5 platforms</td></tr>
+      <tr><td>Reels / Shorts</td><td class="us">Scripts only</td><td>8 a month</td><td>4 a month</td></tr>
+      <tr><td>Ureka CMS</td><td class="us">✓ Included, no extra cost</td><td>—</td><td>✓ Included, no extra cost</td></tr>
+      <tr><td>Report and call</td><td class="us">✓ Monthly</td><td>✓ Monthly</td><td>✓ Monthly</td></tr>
+      <tr><td>Accounts in your name</td><td class="us">✓</td><td>✓</td><td>✓</td></tr>
+    </table>
+    <div class="cmpm m-only">
+      <div class="card"><b style="font-family:var(--display);font-size:20px">Marketing retainer</b><div><span>SEO</span><span>Weekly</span></div><div><span>Blogs</span><span>2 / week</span></div><div><span>Posts</span><span>2 / week × 5</span></div><div><span>Ureka CMS</span><span>Included</span></div></div>
+      <div class="card"><b style="font-family:var(--display);font-size:20px">Video pack</b><div><span>Reels</span><span>8 / month</span></div><div><span>Report</span><span>Monthly</span></div></div>
+      <div class="card"><b style="font-family:var(--display);font-size:20px">Bundle</b><div><span>Everything in retainer</span><span>✓</span></div><div><span>Reels</span><span>4 / month</span></div></div>
+    </div>
+  </div></section>
+
+  <section class="sec"><div class="wrap g3">
+    <div class="card"><div class="ico"><svg class="i"><use href="#i-doc"/></svg></div><h3>Fixed, written price</h3><p>You see the full price before anything starts. It changes only if the scope changes.</p></div>
+    <div class="card"><div class="ico"><svg class="i"><use href="#i-key"/></svg></div><h3>Yours if you leave</h3><p>Accounts, followers, articles and videos stay with you.</p></div>
+    <div class="card"><div class="ico"><svg class="i"><use href="#i-cal"/></svg></div><h3>Billed monthly</h3><p>Pay month by month. No long contract.</p></div>
+  </div></section>
+
+  <section class="sec alt"><div class="wrap faq">
+    <div><span class="eyebrow">Questions</span><h2 class="h2" style="margin-top:16px">About pricing.</h2></div>
+    <div>
+      <div class="qa open"><h4>What does “introductory price” mean?</h4><p>These are launch prices for our first clients. If prices change later, you’ll be told in writing before your next billing month.</p></div>
+      <div class="qa"><h4>Is GST included?</h4></div>
+      <div class="qa"><h4>Is Ureka CMS really free with the retainer?</h4></div>
+      <div class="qa"><h4>Can I switch between plans?</h4></div>
+    </div>
+  </div></section>
+  <div data-inc="cta"></div>
+  <div data-inc="footer"></div>
+</template>
+
+<!-- ================= PAGE: ABOUT ================= -->
+<template id="p-about">
+  <div data-inc="nav"></div>
+  <section class="phero"><div class="wrap">
+    <span class="eyebrow">About Ureka Studio</span>
+    <p class="big-quote" style="margin-top:28px">We’re the marketing and video team of <em>Ureka Technologies</em>, a New Delhi company that builds websites, apps and AI tools. We started Studio because clients kept asking: <em>“Who will bring people to it?”</em></p>
+  </div></section>
+
+  <section class="sec tight dark"><div class="wrap stats">
+    <div class="stat"><div class="v">45+</div><p>projects delivered: websites, apps and AI tools</p></div>
+    <div class="stat"><div class="v">25+</div><p>clients across India</p></div>
+    <div class="stat"><div class="v">2</div><p>products of our own: Ureka LMS and Ureka CMS</p></div>
+    <div class="stat"><div class="v">24 h</div><p>to a written plan and price</p></div>
+  </div></section>
+
+  <section class="sec"><div class="wrap">
+    <div class="sec-head"><div><span class="eyebrow">How we work</span><h2 class="h2">Four rules we keep.</h2></div></div>
+    <div class="g4">
+      <div class="num-card"><div class="n">01</div><h3>Price first</h3><p>Every plan and video is priced in writing before work starts.</p></div>
+      <div class="num-card"><div class="n">02</div><h3>You own it</h3><p>Accounts, content and files sit in your name from day one.</p></div>
+      <div class="num-card"><div class="n">03</div><h3>Talk to the doer</h3><p>You chat with the people doing the work, directly on WhatsApp.</p></div>
+      <div class="num-card"><div class="n">04</div><h3>Report honestly</h3><p>If something isn’t working, the report says so, and we change it.</p></div>
+    </div>
+  </div></section>
+
+  <section class="sec white"><div class="wrap g2" style="gap:72px;align-items:center">
+    <div><span class="eyebrow">Built by us</span><h2 class="h2" style="margin-top:16px">We use our own software for your marketing.</h2><p class="lead" style="margin-top:16px">Our products are the proof that we ship and maintain real software.</p></div>
+    <div style="display:grid;gap:16px">
+      <div class="card prod"><div class="lg" style="background:var(--violet);color:#fff">C</div><div><h3>Ureka CMS</h3><p>The content system behind your blog. Included free with the marketing retainer.</p></div></div>
+      <div class="card prod"><div class="lg" style="background:var(--orange);color:var(--ink)">L</div><div><h3>Ureka LMS</h3><p>White-label learning app for coaching institutes. Every sample video on this site was made for it.</p></div></div>
+      <div class="card prod"><div class="lg" style="background:var(--ink);color:#fff">U</div><div><h3>ureka.dev</h3><p>Websites, apps, WhatsApp tools and AI for businesses in Delhi NCR.</p></div></div>
+    </div>
+  </div></section>
+
+  <section class="sec"><div class="wrap g2" style="gap:72px">
+    <div><span class="eyebrow">Where we work</span><h2 class="h2" style="margin-top:16px">Based in New Delhi. Serving Delhi NCR and nearby cities.</h2><p class="lead" style="margin-top:16px">Meet us in person anywhere within about 100 km of Delhi.</p></div>
+    <div>
+      <p class="small muted" style="font-family:var(--mono);text-transform:uppercase;letter-spacing:.08em;margin-bottom:12px">Delhi NCR</p>
+      <div class="cities"><span class="chip lime">Delhi</span><span class="chip">Noida</span><span class="chip">Greater Noida</span><span class="chip">Gurugram</span><span class="chip">Ghaziabad</span><span class="chip">Faridabad</span></div>
+      <p class="small muted" style="font-family:var(--mono);text-transform:uppercase;letter-spacing:.08em;margin:28px 0 12px">Within ~100 km</p>
+      <div class="cities"><span class="chip">Meerut</span><span class="chip">Sonipat</span><span class="chip">Panipat</span><span class="chip">Rohtak</span><span class="chip">Bahadurgarh</span><span class="chip">Rewari</span><span class="chip">Bhiwadi</span><span class="chip">Hapur</span><span class="chip">Bulandshahr</span><span class="chip">Palwal</span><span class="chip">Modinagar</span><span class="chip">Jhajjar</span></div>
+      <p class="fine" style="margin-top:28px">Ureka Technologies LLP, New Delhi. Not the Kolkata “UREKA Technologies”, SOLIZE Ureka or Eureka Forbes.</p>
+    </div>
+  </div></section>
+  <div data-inc="cta"></div>
+  <div data-inc="footer"></div>
+</template>
+
+<!-- ================= PAGE: CONTACT ================= -->
+<template id="p-contact">
+  <div data-inc="nav"></div>
+  <section class="phero" style="padding-bottom:110px"><div class="wrap">
+    <span class="eyebrow">Contact</span>
+    <h1 class="h1" style="margin-top:22px;max-width:900px">Let’s plan your <span class="it">first month.</span></h1>
+    <p class="lead" style="margin:24px 0 56px">Share your website and goals. You’ll get a written plan, a fixed price and a start date within 24 hours.</p>
+    <div class="cgrid">
+      <div>
+        <div class="wa-card"><span class="chip" style="background:rgba(37,211,102,.15);border-color:transparent;color:#7BF0A8">Fastest</span><h3 class="h3">Message us on WhatsApp</h3><p style="color:var(--muted-d)">Send your website link and what you want: more enquiries, regular posts, or videos. Replies within a few hours.</p><a class="btn"><svg class="i"><use href="#i-wa"/></svg>Get a fixed quote on WhatsApp</a></div>
+        <div class="crow"><div class="ico"><svg class="i"><use href="#i-phone"/></svg></div><div><b>+91 96250 30157</b><span>Call or WhatsApp</span></div></div>
+        <div class="crow"><div class="ico"><svg class="i"><use href="#i-mail"/></svg></div><div><b>info@ureka.dev</b><span>Email</span></div></div>
+        <div class="crow"><div class="ico"><svg class="i"><use href="#i-clock"/></svg></div><div><b>6 am – 11:30 pm</b><span>Every day</span></div></div>
+        <div class="crow" style="border:0"><div class="ico"><svg class="i"><use href="#i-pin"/></svg></div><div><b>New Delhi</b><span>Serving Delhi NCR + ~100 km</span></div></div>
+      </div>
+      <div class="form">
+        <div class="field full"><h3 class="h3">Or send the details here</h3></div>
+        <div class="field"><label>Your name</label><div class="in">Full name</div></div>
+        <div class="field"><label>Business name</label><div class="in">e.g. a clinic, coaching institute, store</div></div>
+        <div class="field"><label>WhatsApp number</label><div class="in">+91</div></div>
+        <div class="field"><label>Website (if any)</label><div class="in">yourbusiness.in</div></div>
+        <div class="field full"><label>What do you need?</label><div class="opts"><span class="chip on">Marketing retainer</span><span class="chip">AI videos</span><span class="chip">Both</span><span class="chip">Not sure yet</span></div></div>
+        <div class="field full"><label>Goals (optional)</label><div class="in ta">More enquiries from Google, regular posts on Instagram…</div></div>
+        <a class="btn btn-p">Get my written plan <svg class="i"><use href="#i-arrow"/></svg></a>
+        <p class="fine" style="grid-column:1/-1;margin:0">We reply on WhatsApp. Your number is only used to send your plan.</p>
+      </div>
+    </div>
+  </div></section>
+
+  <section class="sec alt"><div class="wrap">
+    <div class="sec-head"><div><span class="eyebrow">What happens next</span><h2 class="h2">Three steps, no sales pitch.</h2></div></div>
+    <div class="steps s3">
+      <div class="step"><div class="n">1</div><h3>We look at your site</h3><p>A quick check of your website, Google listing and social pages.</p></div>
+      <div class="step"><div class="n">2</div><h3>Written plan in 24 h</h3><p>What we’ll do in month one, the price and the start date.</p></div>
+      <div class="step"><div class="n">3</div><h3>You decide</h3><p>Say yes on WhatsApp and setup starts. Or don’t. No follow-up spam.</p></div>
+    </div>
+  </div></section>
+  <div data-inc="footer"></div>
+</template>
