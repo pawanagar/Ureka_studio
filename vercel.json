@@ -1,0 +1,10 @@
+{
+  "rewrites": [
+    { "source": "/digital-marketing", "destination": "/" },
+    { "source": "/ai-video", "destination": "/" },
+    { "source": "/work", "destination": "/" },
+    { "source": "/pricing", "destination": "/" },
+    { "source": "/about", "destination": "/" },
+    { "source": "/contact", "destination": "/" }
+  ]
+}
